@@ -1,0 +1,108 @@
+body{
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background: #f5f5f5;
+    transition: 0.3s;
+}
+
+/* Top bar */
+
+.top-bar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Center title */
+
+.title{
+    margin:auto;
+}
+
+/* Dark mode button */
+
+.dark-btn{
+    padding:8px 15px;
+    border:none;
+    background:#333;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Input section */
+
+.input-area{
+    text-align:center;
+    margin-top:30px;
+}
+
+/* Input */
+
+input{
+    padding:10px;
+    width:250px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+/* Add button */
+
+.input-area button{
+    padding:10px 15px;
+    border:none;
+    background:#007bff;
+    color:white;
+    border-radius:5px;
+    margin-left:10px;
+    cursor:pointer;
+}
+
+/* Notes container */
+
+#notes{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:30px;
+}
+
+/* Sticky notes */
+
+.note{
+    background:#fffa65;
+    padding:15px;
+    margin:10px;
+    width:200px;
+    border-radius:8px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* Delete button */
+
+.note button{
+    margin-top:10px;
+    padding:5px 10px;
+    border:none;
+    background:red;
+    color:white;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+/* Dark mode */
+
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.dark .note{
+    background:#333;
+}
+
+.dark input{
+    background:#222;
+    color:white;
+    border:1px solid #444;
+}
